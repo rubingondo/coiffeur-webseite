@@ -280,3 +280,78 @@ footer p {
         grid-template-columns: 1fr;
     }
 }
+
+/* Professioneller Titelbereich */
+
+.hero {
+    min-height: 650px;
+    display: flex;
+    align-items: center;
+    padding: 80px 10%;
+    background:
+        linear-gradient(
+            90deg,
+            rgba(0,0,0,0.88),
+            rgba(0,0,0,0.25)
+        ),
+        url("https://images.unsplash.com/photo-1560066984-138dadb4c035?w=1600")
+        center/cover no-repeat;
+}
+
+.hero-inhalt {
+    max-width: 650px;
+    text-align: left;
+}
+
+.hero-klein {
+    color: #c9a45c;
+    letter-spacing: 5px;
+    font-size: 13px;
+    margin-bottom: 25px;
+}
+
+.hero h2 {
+    font-size: 65px;
+    color: white;
+    line-height: 1.15;
+    margin-bottom: 25px;
+}
+
+.hero-inhalt > p:not(.hero-klein) {
+    font-size: 19px;
+    line-height: 1.8;
+    color: #dddddd;
+    margin-bottom: 35px;
+}
+
+.hero-button {
+    display: inline-block;
+    background: #c9a45c;
+    color: black;
+    padding: 17px 32px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.hero-button:hover {
+    background: white;
+    transform: translateY(-3px);
+}
+
+/* Smartphone */
+@media (max-width: 700px) {
+    .hero {
+        min-height: 500px;
+        padding: 50px 25px;
+    }
+
+    .hero h2 {
+        font-size: 40px;
+    }
+
+    .hero-inhalt > p:not(.hero-klein) {
+        font-size: 16px;
+    }
+}
