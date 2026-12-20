@@ -355,3 +355,68 @@ footer p {
         font-size: 16px;
     }
 }
+
+/* Animation beim Laden */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.hero-inhalt {
+    animation: fadeIn 1.2s ease-out;
+}
+
+/* Angebotskarten */
+.angebot {
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.angebot:hover {
+    transform: translateY(-10px);
+    border-color: #c9a45c;
+}
+
+/* Bilder */
+.galerie-bilder img {
+    transition: transform 0.4s ease, filter 0.4s ease;
+}
+
+.galerie-bilder img:hover {
+    transform: scale(1.05);
+    filter: brightness(1.1);
+}
+
+/* Buttons */
+.termin-button,
+.hero-button {
+    transition: all 0.3s ease;
+}
+
+.termin-button:hover,
+.hero-button:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(201, 164, 92, 0.25);
+}
+
+/* Sanftes Scrollen */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Bewegungen reduzieren, wenn gewünscht */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}
