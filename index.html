@@ -123,10 +123,9 @@
 
     </div>
 
-    <a class="termin-button"
-       href="mailto:info@coiffeur.ch?subject=Terminanfrage">
-       Termin anfragen
-    </a>
+    <a class="termin-button" href="#terminformular">
+    Termin online anfragen
+</a>
 </section>
 
     </main>
@@ -139,3 +138,40 @@
     <script src="script.js"></script>
 </body>
 </html>
+
+<section id="terminformular">
+    <h2>Termin anfragen</h2>
+
+    <p>Wir freuen uns auf deine Anfrage!</p>
+
+    <form id="bookingForm">
+
+        <label for="name">Dein Name</label>
+        <input type="text" id="name"
+               placeholder="Vor- und Nachname" required>
+
+        <label for="email">Deine E-Mail</label>
+        <input type="email" id="email"
+               placeholder="name@beispiel.ch" required>
+
+        <label for="telefon">Telefonnummer</label>
+        <input type="tel" id="telefon"
+               placeholder="Deine Telefonnummer" required>
+
+        <label for="service">Dienstleistung</label>
+        <select id="service" required>
+            <option value="">Bitte auswählen</option>
+            <option>Haarschnitt</option>
+            <option>Waschen & Styling</option>
+            <option>Coloration</option>
+        </select>
+
+        <label for="datum">Wunschdatum</label>
+        <input type="date" id="datum" required>
+
+        <button type="submit">Anfrage vorbereiten</button>
+
+    </form>
+
+    <p id="formularNachricht"></p>
+</section>
